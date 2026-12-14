@@ -1,0 +1,26 @@
+.box{
+    height: 100px;
+    width:100px;
+    background-color: brown;
+    animation: aaa 5s linear infinite;
+}
+
+@keyframes aaa {
+    
+
+    0%{
+        background-color: brown;
+    }
+    25%{
+        background-color:blueviolet;
+    }
+    50%{
+        background-color: greenyellow;
+    }
+    75%{
+        background-color: violet;
+    }
+    100%{
+        background-color: turquoise;
+    }
+}

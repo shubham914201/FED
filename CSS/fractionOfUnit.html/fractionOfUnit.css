@@ -1,0 +1,21 @@
+ .grid-container{
+     display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows:100vh;
+    height: 200vh; 
+    /* border: 2px solid black; */
+    gap: 20px;
+   
+    /* justify-content: center;
+    align-items: center; */
+    .item{
+        background-color: blueviolet;
+         /* padding: 20px;
+        img{
+        height: 100%;
+        width: 100%;
+        } */
+
+    }
+
+}

@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Expense Tracker</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            padding: 20px;
+        }
+
+        .container {
+            width: 500px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        input {
+            width: 95%;
+            padding: 10px;
+            margin: 8px 0;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background: green;
+            color: white;
+            border: none;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: darkgreen;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid black;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        #total {
+            margin-top: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            text-align: right;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Daily Expense Tracker</h1>
+
+        <input type="text" id="category" placeholder="Enter Expense Category">
+
+        <input type="number" id="amount" placeholder="Enter Amount">
+
+        <input type="text" id="category2" placeholder="enter expense category 2">
+
+        <button onclick="addExpense()">Add Expense</button>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Category</th>
+                    <th>Amount</th>
+                    <th>category2</th>
+                </tr>
+            </thead>
+
+            <tbody id="expenseTable">
+
+            </tbody>
+        </table>
+
+        <div id="total">
+            Total Expense : ₹0
+        </div>
+
+    </div>
+
+    <script>
+
+        let total = 0;
+
+        function addExpense() {
+
+            const category = document.getElementById("category").value;
+            const amount = Number(document.getElementById("amount").value);
+            
+
+            if (category === "" || amount <= 0) {
+                alert("Please enter valid details.");
+                return;
+            }
+
+            const table = document.getElementById("expenseTable");
+
+            const row = table.insertRow();
+
+            row.insertCell(0).innerHTML = category;
+            row.insertCell(1).innerHTML = amount;
+
+            total += amount;
+
+            document.getElementById("total").innerHTML =
+                "Total Expense : ₹" + total;
+
+            document.getElementById("category").value = "";
+            document.getElementById("amount").value = "";
+
+        }
+
+    </script>
+
+</body>
+
+</html>

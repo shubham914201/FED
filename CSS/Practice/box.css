@@ -1,0 +1,23 @@
+.box{
+
+    /* application of box model property like
+       height, width, padding, margin, border
+    
+    */
+    height: 100px;
+    width: 100px;
+    background-color: purple;
+    padding: 20px;
+    margin: 20px;
+    border: 2px solid black;
+
+
+    p{
+           /*  content the inside box */
+
+       font-size: 20px;
+       font-family: Arial, Helvetica, sans-serif;
+       font-weight: bold;
+
+    }
+}

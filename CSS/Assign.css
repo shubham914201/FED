@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    padding:0
+}
+
+.A{
+    margin-left: 50%;
+}
+.B{
+     margin-left: 53%;
+}
+.C{
+     margin-left: 49%;
+     border: 2px solid black;
+     width:200px;
+     border-radius: 20px;
+     text-align: center;
+      
+}
+.nav{
+      line-height: 30px;
+}
+
+.subHdr{
+    display: flex;
+    gap: 20px;
+    margin-left: 20px;
+
+    .l{
+        border: 2px solid black;
+        padding:5px;
+        width: 120px;
+        border-radius:15px ;
+        text-align: center;
+    }
+
+    .r{
+        border: 2px solid black;
+        padding:5px;
+        width: 120px;
+        border-radius:15px ;
+        text-align: center;
+    }
+
+}
+
+.heroSec{
+    margin-left:20px;
+    margin-top: 20px; 
+    display: flex;
+    gap: 10px;
+  }
+.heroSec .l1{
+        width:250px;
+        height:60px;
+        border:2px solid black;
+        border-radius: 15px;
+        padding: 10px;
+        /* line-height: 1px; */
+    }
+
+.heroSec .c1{
+        width:250px;
+        height:60px;
+        border:2px solid black;
+        border-radius: 15px;
+        padding: 10px;
+        /* line-height: 1px; */
+    }
+
+.heroSec .r1{
+        width:250px;
+        height:60px;
+        border:2px solid black;
+        border-radius: 15px;
+        padding: 10px;
+        /* line-height: 1px; */
+    }
+
+section input{
+    width: 50px;
+    height: 30px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.seats .l2{
+    margin-left: 20px;
+}
+
+.seats{
+    display: flex;
+    gap: 10px;
+    margin-top:20px ;
+}
+
+.r2{
+    border: 2px solid black;
+    border-radius: 15px;
+    margin-left: 22%;
+    /* text-align: center; */
+
+}
+.r2 .innerDiv{
+    margin: 10px 10px;
+}
+
+.r2 .innerDiv hr{
+    margin: 10px 0px;
+}
+
+.r2 .innerDiv pre{
+       
+    padding: 5px;
+
+}
+
+.r2 .innerDiv .btn{
+    margin-left: 10px;
+    margin-top: 50px;
+    padding: 10px;
+
+    width: 300px;
+    border: 2px solid black;
+    border-radius: 15px;
+}

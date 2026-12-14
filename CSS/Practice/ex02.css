@@ -1,0 +1,14 @@
+.box1{
+    height: 100px;
+    width: 100px;
+    background-color: purple;
+    margin: 20px;
+    padding: 20px;
+    transition-duration: 1s;
+    transition-property: all;
+    transition-delay: 0.1s;
+}
+.box:hover{
+    background-color: ;
+}
+

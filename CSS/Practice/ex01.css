@@ -1,0 +1,15 @@
+.div1{
+    height: 600px;
+    width: 600px;
+    gap: 20px;
+    display: flex;
+
+    .d{
+        background-color: aqua;
+         height: 100px;
+    width: 100px;
+    margin: 20px;
+    /* gap: 20px; */
+
+    }
+}

@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+#B{
+    margin-left: 45%;
+}
+#C{
+    margin-left: 60%;
+}
+#D{   
+    width: 150px;
+    height:20px ;
+    border: 2px solid black;
+    border-radius: 40%;
+}
+
+#cards{
+    display: flex;
+  
+    #card{
+        border: 2px solid black ;
+        border-radius: 20px;
+        margin: 10px;
+        margin-left: 20px;
+        padding: 5px;
+        background-color: black;
+        color: white;
+
+    }
+}
+
+.cards2{
+
+    display: flex;
+    justify-content: center;
+
+    .card2{
+        border: 2px solid black;
+        border-radius: 25px;
+        margin-left: 20px;
+        margin-top: 10px;
+        width: 200px;
+        height: 70px;
+
+        .A1{
+            margin-left: 20px;
+            margin-top: 20px;
+        }
+    }
+}
+
+.subCard{
+    margin-left: 10px;
+    border:2px solid black ;
+    width: 200px;
+    height: 200px;
+    #E1{
+        margin-top: 10px;
+    }
+    #E2{
+        margin-top: 10px;
+    }
+
+    .crds{
+        margin-top: 10px;
+    }
+
+    .crd{
+        display: flex;
+        justify-content:space-around;
+    }
+}
+/* line height -- to give space bw the elements */
+/* gap -- to give gap */
+/* width - fit-content --> take width of the content */
+
+/* use label for ctreating seats like A B C.....
+   input to take for seat 1 2 3.... */
+   

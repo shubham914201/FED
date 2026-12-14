@@ -1,0 +1,64 @@
+
+
+
+
+/* .container{
+    display: flex;
+    h1{
+    margin: 20px;
+    border: 1px solid black;
+    width: fit-content;
+    padding: 20px;
+    
+}
+
+#a{
+    background-color: aqua;
+}
+#b{
+    background-color: brown;
+    position: relative;
+    top: 20px;
+    
+
+}
+#c{
+    background-color: blue;
+   
+}
+#d{
+    background-color: yellow;
+    
+}
+
+} */
+
+.container{
+    display: flex;
+    h1{
+    margin: 20px;
+    border: 1px solid black;
+    width: fit-content;
+    padding: 20px;
+    }
+}
+
+#a{
+    background-color: aqua;
+    /* position: fixed;
+    */
+}
+#b{
+    background-color: brown;
+   /* position: fixed; */
+    /* top: 20px; */
+}
+
+#c{
+    background-color: blue;
+   
+}
+#d{
+    background-color: yellow;
+  
+}

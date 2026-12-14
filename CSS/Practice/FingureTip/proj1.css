@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding:0;
+    color: white;
+}
+
+#nav{
+    background-color: black;
+    height: 60px;
+   
+    
+}
+
+ a{
+    text-decoration: none;
+    margin-right:200px ;
+    }
+
+#logo{
+    color: orange;
+}
+
+button{
+    color: orange;
+}

@@ -1,0 +1,31 @@
+.road{
+    position: relative;
+    top: 10px;
+
+    #b{
+   height:200px;
+   width: 100%;
+    }
+}
+
+.car{
+    position: relative;
+    bottom: 100px;
+    animation:  carmove 4s linear infinite ;
+      #a{ 
+        height: 50px;
+        width: 50px;
+      }
+
+     
+    }
+
+    @keyframes carmove {
+        0%{
+             transformX: translateX(0);
+        }
+        100%{
+               transform:translateX(400px);
+        }
+
+    }
